@@ -1,0 +1,7 @@
+{
+  "input": "What is justice?",
+  "expectedStructures": {
+    "concepts": ["justice"],
+    "responseType": "socratic_question"
+  }
+}

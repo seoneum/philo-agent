@@ -1,0 +1,9 @@
+node_modules/
+dist/
+data/philo.sqlite
+data/cache/*
+!data/.gitkeep
+!data/cache/.gitkeep
+*.log
+.env
+.DS_Store

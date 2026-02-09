@@ -1,0 +1,8 @@
+{
+  "input": "I believe happiness is the highest good",
+  "expectedStructures": {
+    "concepts": ["happiness", "good"],
+    "claims": ["happiness is the highest good"],
+    "responseType": "socratic_question"
+  }
+}
